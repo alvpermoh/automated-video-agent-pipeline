@@ -1,0 +1,12 @@
+google-genai
+google-generativeai
+google-cloud-texttospeech
+python-dotenv
+streamlit
+google-auth-oauthlib
+google-api-python-client
+watchdog
+google-cloud-aiplatform
+pydub
+edge-tts
+openai-whisper

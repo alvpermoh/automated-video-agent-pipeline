@@ -1,0 +1,17 @@
+
+**/.env
+**/*.key
+tokengit.txt
+claves/
+data/
+logs/
+nanobanana-output/
+results/
+archive/
+__pycache__/
+venv/
+.venv/
+.pytest_cache/
+.obsidian/
+*.prof
+*.log
